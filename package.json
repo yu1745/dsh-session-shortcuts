@@ -1,11 +1,11 @@
 {
   "name": "@yu1745/dsh-session-shortcuts",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Cycle through visible DSH Web sessions with keyboard shortcuts.",
   "type": "module",
   "engines": {
     "node": ">=22",
-    "dsh": "^0.2.3-alpha.4"
+    "dsh": "^0.3.0-rc.3"
   },
   "exports": {
     ".": "./index.js",
